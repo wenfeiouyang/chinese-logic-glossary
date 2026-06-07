@@ -1,0 +1,24 @@
+site_name: Chinese Logic Glossary
+site_url: https://example.com
+theme:
+  name: material
+  font:
+    text: Merriweather
+  logo: assets/logo-header.png
+  favicon: assets/logo-header.png
+  palette:
+    # Dark Mode
+    - scheme: slate
+      toggle:
+        icon: material/weather-sunny
+        name: Dark mode
+      primary: purple
+      accent: deep purple
+
+    # Light Mode
+    - scheme: default
+      toggle:
+        icon: material/weather-night
+        name: Light mode
+      primary: custom
+      accent: deep orange
