@@ -1,7 +1,5 @@
 # Volume 2 Glossary
 
-> Converted from `20260420General Glossary 1+2.docx` for use in a MkDocs site.
-
 ## Abbreviations
 
 【5Q】= 5 Questions； 【V1】= Volume 1；
