@@ -1,0 +1,3 @@
+# tiāndào
+
+tiāndào 天道 ‘The natural way’, is the normative structure Daoists prefer in contrast to the “human [dào](../../volume-1/d/dao.md)” (人道) championed by Confucians. While the link to astronomy, ([tiān](tian.md)) and the example of the path of water suggests a physical interpretation, the stronger link is to the dào of all living things and an organic conception of things emerging (being born) from and returning to physical nature. Treated as a contrast by early Daoists, [Zhuāngz](../../volume-1/z/zhuangz.md)ǐ famously accepts the continuity of human and natural dào, since humans are among the naturally emerging creatures “under the sky.” 【C】

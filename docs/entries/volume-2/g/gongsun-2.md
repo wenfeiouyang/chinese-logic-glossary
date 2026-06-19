@@ -1,0 +1,3 @@
+# Gōngsūn
+
+Gōngsūn Lóng 公孫龍 (c. 320 - 250 BCE), Chinese philosopher, attached to the School of Names. Author of the [Gōngsūnlóngz](gongsunlongz.md)ǐ, a book of fourteen scrolls, no longer extant as such. The received version of this book consists of 6 scrolls of uncertain degrees of authenticity. He is renowned as a clever logician, defending with interesting and puzzling arguments paradoxes such as ‘white horses are not horses’, or showing great attention to the relation between names, things, indications (also referred to in English as ‘pointings’), or to the problem of change or to the [jiānbái](../j/jianbai.md) problem. His work was traditionally dismissed as sophistry but has more recently been lauded for its logical perspicuity. 【L】

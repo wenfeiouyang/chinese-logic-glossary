@@ -1,0 +1,4 @@
+# fēi
+
+fēi 非 (1) ‘not right, wrong, unreasonable,’ the opposite of [shì](../../volume-1/s/shi-3.md), cf. Xiǎoqǔ NO6 ‘make clear the difference between right and wrong’ ([míng](../../volume-1/m/ming.md) shì fēi [zhī](../z/zhi.md) fēn) (2) ‘oppose, criticise, accuse’, cf. Xiǎoqǔ NO11 ‘if you yourself hold a position do not oppose (fēi) someone else who holds it; if you yourself do not hold a position do not demand that someone else holds it’ (有諸己不非諸人，無諸己不求諸人) (3) ‘is not, has not’, cf. Xiǎoqǔ NO15 ‘killing a robber is not (fēi) killing a person’ (殺盜人非殺人也), [Mòjīng](../../volume-1/m/mojing.md) A83 ‘not having (fēi) that [cause] there must be no [such result]; it is necessary [i.e. an inevitable correspondence]’ (非彼必不有，必也).
+[I propose to add:] fēi 非 in sense (3) is also abundantly used in the Zhǐwùlùn, adding obscurity to the text wherein it combines with the ambiguities of zhǐ 指. 【L】

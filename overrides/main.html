@@ -1,0 +1,8 @@
+{% extends "base.html" %}
+
+{% block body %}
+  {% if page and page.url == '' %}
+    {% set _ = body_class.append('home-search-page') %}
+  {% endif %}
+  {{ super() }}
+{% endblock %}

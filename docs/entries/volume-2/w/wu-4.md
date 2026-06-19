@@ -1,0 +1,3 @@
+# wú
+
+wú [wéi](wei.md) ér wú [bù](../../volume-1/b/bu-2.md) wéi 無為而無不為. ‘Avoid social constructs, and yet avoid not using social constructs.’ The Lǎozǐ’s apparent recognition that the wú wéi slogan is paradoxical in the same way [Shèn](../s/shen-5.md) [Dào](../../volume-1/d/dao.md)’s “abandon knowing” slogan was (see [qì](../q/qi-4.md) [zhī](../z/zhi.md) 棄知). If we are to avoid guiding our behavior using social constructs, names, words, language as a component of a human or social dào, then we the slogan itself must not be followed because both wú and wéi are bits of language Both social constructs that function in a human, social dào. 【C】

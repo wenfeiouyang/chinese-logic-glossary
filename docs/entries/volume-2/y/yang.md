@@ -1,0 +1,3 @@
+# Yáng
+
+Yáng [Zhū](../../volume-1/z/zhu.md)楊朱, a shadowy personage from the dawn of the period of the zǐ 子 “philosophy masters,” often regarded as a proto-Daoist because a chapter of The [Lièz](../l/liez.md)ǐ is devoted to his teaching. Because scholars doubt the reliability of that account, they balance that account of his doctrines with descriptions by his more contemporary rivals, especially Mencius. Most conclude, therefore, that he argued the natural [dào](../../volume-1/d/dao.md) for us was egoist. This is described as 為我 [wéi](../w/wei.md) wǒ “for me.” Mencius attributes to Yáng a colorful statement that he would not sacrifice “one hair from his body to benefit the whole world of living things.” 【C】

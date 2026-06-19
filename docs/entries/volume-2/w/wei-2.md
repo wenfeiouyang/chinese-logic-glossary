@@ -1,0 +1,3 @@
+# wěi
+
+wěi 偽 ‘artifice’, See wúwéi 無為. Adding a “human” semantic component to the concept [wéi](wei.md) yields a term that emphasizes even more the human, social construct vs nature dynamic of Classical Chinese thought. For most writers, its unnaturalness suggests inauthenticity, hypocrisy and fakery. Thus, it later becomes a common translation for false. It is a bellwether of how the humanism (social construct) vs. naturalism dynamic (Confucianism-Mohism vs Daoism) of Chinese thought replaces belief-reality dynamic of the west. The [Xúnz](../../volume-1/x/xunz.md)ǐ wing of Confucianism is the main classical instance of valorizing artifice as the source of human transcendence from our natural state. 【C】

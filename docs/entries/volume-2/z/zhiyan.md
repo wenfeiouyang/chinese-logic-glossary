@@ -1,0 +1,3 @@
+# zhīyán
+
+zhīyán 巵言 ‘goblet words, tipping-vessel words, spillover saying’, a type of language use attributed to [Zhuāng](zhuang.md) [Zhōu](../../volume-1/z/zhou.md). Goblet words are characterized by their ability to alternate between opposing positions, much like a vessel that tips over when filled and rights itself when emptied. This approach to language allows the language user to avoid confinement to a single standpoint. The term ‘goblet words’ refers to (1) the use of such language in everyday social interaction, enabling the language user to go along with situational demands, and (2) stylistic structures found in the [Zhuāngz](../../volume-1/z/zhuangz.md)ǐ that embody this interchanging of positions. 【W】

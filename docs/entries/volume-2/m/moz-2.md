@@ -1,0 +1,3 @@
+# Mòz
+
+Mòzǐ 墨子 Mo Tzu (c.476 – c.390 BCE), ‘Master [Mò](../../volume-1/m/mo.md)’, the philosopher Mò Dí 墨翟, whose ingenious logical arguments in the defence of political and ethical doctrines are recorded in the eponymously named Mòzǐ, together with work by his followers, ‘the Mohists’, both on military engineering and on logic, ethics and science ([mòbiàn](../../volume-1/m/mobian.md)). Mòzǐ used a form of consequentialist reasoning to justify a number of theses, including the principle of ‘universal caring’ (兼愛), a harsh but meritocratic form of government, and an opposition to state violence and excessive expenditure. 【V1】

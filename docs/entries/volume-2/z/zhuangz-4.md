@@ -1,0 +1,3 @@
+# Zhuāngz
+
+Zhuāngzǐ莊子 [Chuang Tzu] ‘Master [Zhuāng](zhuang.md),’ book named after the Warring States philosopher Zhuāng [Zhōu](../../volume-1/z/zhou.md) 莊周. The extant 33-chapter version of the text is the result of extensive redaction by [Guō](../../volume-1/g/guo.md) Xiàng (d. 312). The first part of the book, which includes the logically significant second chapter (Zhuāngzǐ 2), is widely ascribed to Zhuāng Zhōu, although this attribution lacks supporting evidence. The book is composed in a mixture of genres and incorporates multi-perspectival, stylistic structures that exhibit the non-linear ideas on language and human interaction expressed within the text. 【W】

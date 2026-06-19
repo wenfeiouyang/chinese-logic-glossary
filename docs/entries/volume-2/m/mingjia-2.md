@@ -1,0 +1,3 @@
+# míngjiā
+
+míngjiā 名家, often translated as ‘school of names,’ but also referred to as ‘the Chinese sophists,’ the ‘Chinese logicians,’ etc. is a convenient grouping of thinkers of the Warring states period who were interested in ‘names,’ which they understood in a linguistic or logical sense, giving great attention to debate, paradoxes and questions of language. [Gōngsūn](../../volume-1/g/gongsun.md) Lóng and [Huì](../../volume-1/h/hui.md) Shī are two prominent scholars of this group. They were opposed to members of other ‘schools,’ who were giving ethical or political content to the concept of name: Confucians, Mohists, Legalists, etc. 【L】

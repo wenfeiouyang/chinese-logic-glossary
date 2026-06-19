@@ -1,0 +1,3 @@
+# Mòz
+
+Mòzǐ [Mo Tzu] 墨子 ‘Master [Mò](mo.md)’, c.470–c.391 BCE, the philosopher Mò Dí, whose ingenious logical arguments in the defence of political and ethical doctrines are recorded in the eponymously named Mòzǐ, together with work by his followers, ‘the Mohists’, both on military engineering and on logic, ethics and science, the latter being known collectively as the [Mòbiàn](mobian.md) ‘Mohist dialectics’. Mòzǐ used a form of consequentialist reasoning to justify a number of theses, including the principle of ‘universal caring’ (兼愛), a harsh but meritocratic form of government, and an opposition to state violence and excessive expenditure.

@@ -1,0 +1,3 @@
+# Dèng
+
+Dèng Xī 鄧析 (545 - 501 BCE), prominent lawyer and political activist of the state of [Zhèng](../../volume-1/z/zheng.md), considered to be the first representative of the [míngjiā](../m/mingjia.md) ‘School of Names’, he is known for his methods of [xíng](../../volume-1/x/xing.md) [míng](../../volume-1/m/ming.md) [zhī](../z/zhi.md) [biàn](../../volume-1/b/bian.md) ‘argumentation concerning written law’, his [wú](../../volume-1/w/wu.md) qióng zhī [cí](../../volume-1/c/ci.md) ‘endless propositions’, and his claiming that there are liǎng [kě](../../volume-1/k/ke.md) zhī [shuō](../../volume-1/s/shuo.md) ‘[opposing] explanations that are both admissible’. 【DZT】

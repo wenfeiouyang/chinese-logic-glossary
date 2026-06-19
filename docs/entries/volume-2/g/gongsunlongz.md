@@ -1,0 +1,3 @@
+# Gōngsūnlóngz
+
+Gōngsūnlóngzǐ 公孫龍子, a no longer extant book consisting of 14 scrolls ([piān](../../volume-1/p/pian.md)) attributed to [Gōngsūn](../../volume-1/g/gongsun.md) Lóng. The received text consists now of 6 chapters: [Jìf](../j/jif.md)ǔ 跡府 ‘Store-house of Traces’, serving as an introduction; [Báim](../b/baim.md)ǎ[lùn](../../volume-1/l/lun.md) 白馬論 ‘Essay on the White Horse’; Zhǐwùlùn 指物論 ‘Essay on Meanings and Things’; [Tōngbiànlùn](../t/tongbianlun.md) 通變論 ‘Essay on Understanding Change’; [Jiānbáilùn](../j/jianbailun.md) 堅白論 ‘Essay on Hard and White’; [Míngshílùn](../m/mingshilun.md) 名實論 ‘Essay on Names and Actualities’. 【L】
